@@ -31,8 +31,6 @@
     - ID tidak ditemukan: Aplikasi menampilkan `Error: Catatan dengan ID <id> tidak ditemukan`
     - ID bukan angka: Aplikasi menampilkan `Error: ID harus berupa angka`
 
----
-
 ## UC3:  Edit Catatan
 
 - **Actor:** Pengguna
@@ -49,26 +47,30 @@
     - ID tidak ditemukan: Aplikasi menampilkan `Error: Catatan dengan ID <id> tidak ditemukan`
     - Input baru kosong: Aplikasi menampilkan `Error: Isi catatan tidak boleh kosong` dan perubahan dibatalkan
 
----
-
-## UC4: List Catatan
+## UC4: List Catatan/Tag
 
 - **Actor:** Pengguna
 - **Requirement:** R4
 - **Main Steps:**
-    1. Pengguna mengetik `list` lalu enter
-    2. Aplikasi menampilkan list seluruh catatan yang tersimpan 
+    1. Pengguna mengetik `list` atau `list tag` lalu enter
+    2. Aplikasi menampilkan list seluruh catatan atau tag yang tersimpan
+- **Not found:**
+    - Belum ada catatan/tag: Aplikasi menampilkan `Tidak ada catatan/tag yang tersimpan`
 
 ## UC5: Search Catatan
 
 - **Actor:** Pengguna
 - **Requirement:** R5
 - **Main Steps:**
-    1. Pengguna mengetik `search <keyword>` atau `search <#tag>` lalu enter
+    1. Pengguna mengetik `search <keyword>` atau `searchtag <tag>` lalu enter
     2. Aplikasi mencari catatan berdasarkan keyword atau tag
     3. Aplikasi menampilkan list catatan yang ditemukan
 - **Wrong input:**
-  - Keyword/tag kosong: Aplikasi menampilkan "Format: search \[keyword/tag\] Masukkan keyword atau tag yang ingin dicari"
+    - Keyword kosong: Aplikasi menampilkan `Format: search [keyword]   Masukkan keyword yang ingin dicari`
+    - Tag kosong: Aplikasi menampilkan `Format: searchtag [tag]   Masukkan tag yang ingin dicari`
+- **Not found:**
+    - Tidak ditemukan: Aplikasi menampilkan `Tidak ada catatan yang ditemukan`
+    - Belum ada catatan: Aplikasi menampilkan `Tidak ada catatan yang tersimpan`
 
 ## UC6: List Command Yang Tersedia
 
@@ -78,5 +80,5 @@
     1. Pengguna mengetik `help` lalu enter
     2. Aplikasi menampilkan list command yang tersedia beserta formatnya
 - **Command hint:**
-  - Saat start aplikasi: Aplikasi menampilkan "Gunakan `help` untuk melihat daftar command yang tersedia"
-  - Input command tidak dikenali: Aplikasi menampilkan "Error: Command tidak dikenali. Gunakan `help` untuk melihat daftar command"
+    - Saat start aplikasi: Aplikasi menampilkan `Gunakan command help untuk melihat daftar command yang tersedia`
+    - Input command tidak dikenali: Aplikasi menampilkan `Error: Command tidak dikenali. Gunakan command help untuk melihat daftar command`
