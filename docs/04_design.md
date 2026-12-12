@@ -31,10 +31,11 @@ Catatan disimpan pada `notes.json`:
 
 | Function | Job | Req |
 |----------|-----|-----|
+| `main()` | Memuat catatan dari save file dan melakukan loop untuk input command | R7 |
 |  |  |  |
 |  |  |  |
 |  |  |  |
-| `list()` | Menampilkan seluruh catatan yang tersimpan | R4 |
+| `list_note()` | Menampilkan seluruh catatan yang tersimpan | R4 |
 | `list_tag()` | Menampilkan seluruh tag yang tersimpan | R4 |
 | `search()` | Mencari catatan berdasarkan keyword | R5 |
 | `search_tag()` | Mencari catatan berdasarkan tag | R5 |
